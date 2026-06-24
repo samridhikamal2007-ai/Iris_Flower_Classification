@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🌸 Iris Flower Classification
 **QSkill Internship — AI & Machine Learning | Task 1 | June–July 2026**
 
@@ -86,3 +87,6 @@ Plots saved to `plots/`:
 
 ## License
 MIT © 2026
+=======
+# Iris_Flower_Classification
+>>>>>>> 91acaf3567727fdfd85fe58077935f52990c4f7e
